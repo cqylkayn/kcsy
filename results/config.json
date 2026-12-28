@@ -1,0 +1,35 @@
+{
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "methods": [
+    "fedavg",
+    "fedpid",
+    "fedbalancer",
+    "fedbalancer_fedpid"
+  ],
+  "experiment_config": {
+    "rounds": 60,
+    "clients_per_round": 6,
+    "local_epochs": 2,
+    "local_lr": 0.4,
+    "l2": 0.001,
+    "target_accuracy": 0.82,
+    "pid_bins": 3,
+    "pid_smoothing": 4.0,
+    "profile_ema": 0.45,
+    "unique_factor": 1.0,
+    "redundant_factor": 0.1,
+    "synergy_factor": 0.5,
+    "profile_floor_ratio": 0.2,
+    "balancer_sample_ratio": 0.7,
+    "balancer_high_loss_quantile": 0.5,
+    "balancer_min_clients": 3,
+    "comm_delay": 0.25
+  },
+  "dataset": "synthetic 5-class, 8-feature, 10-client non-IID classification"
+}
